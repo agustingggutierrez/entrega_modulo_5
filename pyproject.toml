@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "agente-pedidos-langgraph"
+version = "0.1.0"
+description = "Agente ReAct persistente con LangGraph y herramientas simuladas"
+authors = ["Estudiante <estudiante@example.com>"]
+readme = "README.md"
+packages = [{ include = "agente_pedidos", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+langgraph = ">=0.6,<2"
+langgraph-checkpoint-sqlite = ">=2,<4"
+langchain-openai = ">=0.3,<2"
+python-dotenv = ">=1,<2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8,<10"
+
+[tool.poetry.scripts]
+agente-pedidos = "agente_pedidos.main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

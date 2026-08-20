@@ -1,0 +1,12 @@
+{
+  "thread_id": "demo-cliente-102",
+  "question": "¿Cuántos pedidos tuvo el cliente 102, cuál fue el total y el último?",
+  "pasos": [
+    {"nodo": "modelo", "accion": "buscar_cliente", "argumentos": {"cliente_id": 102}},
+    {"nodo": "herramientas", "resultado": {"cliente_id": 102, "nombre": "Ana Pérez", "estado": "activo"}},
+    {"nodo": "modelo", "accion": "buscar_pedidos", "argumentos": {"cliente_id": 102}},
+    {"nodo": "herramientas", "resultado": {"cliente_id": 102, "cantidad": 3, "total": 14500, "ultimo_pedido": {"pedido_id": "P-1099", "total": 6500}}},
+    {"nodo": "modelo", "respuesta": "Ana Pérez tuvo 3 pedidos por un total de $14.500. El último fue P-1099 por $6.500."}
+  ]
+}
+
